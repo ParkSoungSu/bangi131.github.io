@@ -1,0 +1,2 @@
+/* Launch the detailed, shared-geometry apartment-complex viewer. */
+(()=>{'use strict';if(window.SITE_DATA?.enableLegacy3D===false)return;const parent=document.querySelector('.hero-content');if(!parent)return;const link=document.createElement('a');link.className='model-launch';link.textContent='상세 3D 단지 둘러보기 ↗';link.href=location.protocol==='file:'?'./단지전체-상세3D모델.html':'./complex-study.html';parent.append(link);})();
